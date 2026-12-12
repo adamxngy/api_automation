@@ -5,6 +5,7 @@ import com.na.automation.services.UserService;
 import org.testng.annotations.Test;
 
 import java.util.List;
+
 import static org.hamcrest.Matchers.*;
 
 public class UsersApiTest {

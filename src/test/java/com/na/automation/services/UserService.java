@@ -4,7 +4,6 @@ import com.na.automation.model.User;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
-import static io.restassured.RestAssured.get;
 import static io.restassured.RestAssured.given;
 
 public class UserService {
