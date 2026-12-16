@@ -52,6 +52,6 @@ public class UsersApiTest {
     @Test
     public void deleteUser() {
         int id = 1;
-        userService.deleteUser(id).then().statusCode(200).body("id", equalTo(id));
+        userService.deleteUser(id).then().statusCode(200).body(equalTo("{}"));
     }
 }
