@@ -30,6 +30,6 @@ public class UserService {
     }
 
     public Response deleteUser(int id) {
-        return given().baseUri(BASE_URL).pathParam("id", id).when().put(USER_ENDPOINT);
+        return given().baseUri(BASE_URL).pathParam("id", id).when().delete(USER_ENDPOINT);
     }
 }
