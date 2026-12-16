@@ -12,7 +12,9 @@ public class UserService {
     private static final String USER_ENDPOINT = "/users/{id}";
 
     public Response getUsers() {
-        return given().baseUri(BASE_URL).when().get(USERS_ENDPOINT);
+        return given().baseUri(BASE_URL)
+                .when()
+                .get(USERS_ENDPOINT);
     }
 
     public Response getUser(int id) {
